@@ -1,6 +1,6 @@
 # ice-desert-game
 
-Traverse the deadly desert and make your way to safety at the Arch. Survive burning hot days and freezing nights, adapt to extreme temperatures and find your way through the wasteland.
+Traverse the deadly desert and reach safety at the Arch. Survive burning hot days and freezing nights, adapt to extreme temperatures and find your way through the wasteland.
 Loot, craft, upgrade and attach new parts to your vehicle as you progress deeper and deeper into the desert.
 
 [ Prototype in Unity ]
